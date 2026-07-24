@@ -18,11 +18,11 @@ Currently building **data analytics engineering** projects — end-to-end pipeli
   — End-to-end pipeline: Python ingestion → PostgreSQL → dbt (Medallion architecture) → Metabase · CI/CD
 - [**ga4-bigquery-ecommerce-analytics**](https://github.com/Neotopia/ga4-bigquery-ecommerce-analytics)
   — SQL analysis of GA4 event data: acquisition, funnel, retention, churn · BigQuery
-- [**bigquery-sql-fintech**](https://github.com/Neotopia/bigquery-sql-fintech)
-  — SQL queries on fintech data: window functions, transaction analysis · BigQuery
+- [**bigquery-real-estate-dvf-paris**](https://github.com/Neotopia/bigquery-real-estate-dvf-paris)
+  — Real French open-data (DVF) property sales: Python EL → BigQuery raw → dbt staging & marts, with tests · BigQuery · dbt
 
 ## 🔗 Portfolio & contact
 
 [neotopia.github.io](https://neotopia.github.io) · [LinkedIn](https://www.linkedin.com/in/lisa-momas)
 
-📍 Paris · Open to Data Analytics & Analytics Engineering roles
+📍 Paris
