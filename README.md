@@ -14,12 +14,12 @@ Currently building **data analytics engineering** projects — end-to-end pipeli
 
 ## 📂 Featured projects
 
-- [**stock-analytics-pipeline**](https://github.com/Neotopia/stock-analytics-pipeline)
-  — End-to-end pipeline: Python ingestion → PostgreSQL → dbt (Medallion architecture) → Metabase · CI/CD
-- [**ga4-bigquery-ecommerce-analytics**](https://github.com/Neotopia/ga4-bigquery-ecommerce-analytics)
-  — SQL analysis of GA4 event data: acquisition, funnel, retention, churn · BigQuery
-- [**bigquery-real-estate-dvf-paris**](https://github.com/Neotopia/bigquery-real-estate-dvf-paris)
-  — Real French open-data (DVF) property sales: Python EL → BigQuery raw → dbt staging & marts, with tests · BigQuery · dbt
+- [**global-stock-market-pulse**](https://github.com/Neotopia/global-stock-market-pulse)
+  — Detects market-wide signals across global stock markets: world index tracking, US sector view, whale-signal detection · Python → PostgreSQL → dbt → Metabase · CI/CD
+- [**ga4-ecommerce-analytics**](https://github.com/Neotopia/ga4-ecommerce-analytics)
+  — SQL analysis of GA4 e-commerce event data, focused on acquisition: channel performance, funnel, retention, churn · BigQuery
+- [**real-estate-dvf-paris**](https://github.com/Neotopia/real-estate-dvf-paris)
+  — Monitors real estate market trends in Paris using real French open-data (DVF): Python EL → BigQuery raw → dbt staging & marts, with tests · BigQuery · dbt
 
 ## 🔗 Portfolio & contact
 
